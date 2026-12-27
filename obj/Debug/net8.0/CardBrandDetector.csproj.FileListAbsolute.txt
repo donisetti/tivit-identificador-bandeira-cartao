@@ -1,0 +1,16 @@
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\bin\Debug\net8.0\CardBrandDetector.exe
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\bin\Debug\net8.0\CardBrandDetector.deps.json
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\bin\Debug\net8.0\CardBrandDetector.runtimeconfig.json
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\bin\Debug\net8.0\CardBrandDetector.runtimeconfig.dev.json
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\bin\Debug\net8.0\CardBrandDetector.dll
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\bin\Debug\net8.0\CardBrandDetector.pdb
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBrandDetector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBrandDetector.AssemblyInfoInputs.cache
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBrandDetector.AssemblyInfo.cs
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBrandDetector.csproj.CoreCompileInputs.cache
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBrandDetector.dll
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\refint\CardBrandDetector.dll
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBrandDetector.pdb
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBrandDetector.genruntimeconfig.cache
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\ref\CardBrandDetector.dll
+C:\Lab\dio\dio-tivit-cartao-bandeira\copilot\obj\Debug\net8.0\CardBran.8E5689DB.Up2Date
